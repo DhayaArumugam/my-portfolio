@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tailwind Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="border">
+
+<header class="text-center py-10  shadow top-0 bg-gray-100">
+    <nav class=" direction text-right flex justify-end">
+        <ul class="flex ">
+            <li class="p-4"><a href="#">Home</a></li>
+             <li class="p-4"><a href="#about">About</a></li>
+              <li class="p-4"><a href="#skills">Skills</a></li>
+               <li class="p-4"><a href="#project">Project</a></li>
+                <li class="p-4"><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+  </header>
+<section class="text-center py-20 bg-white">
+  <h1 class="text-4xl md:text-=5xl font-bold mb-4">Dhayalan A</h1>
+    <p class="text-gray-600 mb-5">Front End Developer</p>
+    <span>I am currently learning Front End web development and focusing on building <br>
+         modern web applications using HTML, CSS, Tailwind, JavaScript and React.</span><br>
+         <button class="bg-blue-500 text-white px-4 py-2 rounded m-12">See My Work</button>
+ </section>
+  <section id="about" class=" mx-auto px-6 bg-gray-100 ">
+    
+    <div class="grid text-center mx-20 px-4">
+      <h1 class="text-center font-bold text-4xl mb-6"> About Me</h1>
+      <span>I am an aspiring web developer currently learning full stack development. My focus is on building responsive and user-friendly web applications using modern technologies such as HTML, CSS, Tailwind CSS, JavaScript, and React. During my learning journey, I enjoy working on small projects that help me understand real-world development concepts such as responsive layouts, component structure, and clean UI design. I believe that consistent practice and building projects are the best ways to improve development skills. My goal is to become a professional full stack developer and contribute to building scalable and useful web applications.</span>
+    </div>
+     
+
+  </section>
+  <section id="skills" class="bg-white py-20 " >
+    <h2 class="text-center font-bold text-3xl mb-12">Skills</h2>
+            <div class="max-w-5xl  mx-auto grid text-center grid-cols-2 md:grid-cols-4 gap-6">
+              <div class="bg-gray-100 p-6 rounded shadow">HTML 5</div>
+              <div class="bg-gray-100 p-6 rounded shadow">CSS 3</div>
+              <div class="bg-gray-100 p-6 rounded shadow">BOOTSTRAP 5</div>
+              <div class="bg-gray-100 p-6 rounded shadow">JAVASCRIPT</div>
+              <div class="bg-gray-100 p-6 rounded shadow">NODE JS</div>
+            </div>
+  </section>
+  <section id="project" class=" mx-auto py-20 px-4 bg-gray-100">
+      <h2 class="text-center font-bold text-3xl mb-12">projects</h2>
+      <div class="grid gap-6 md:grid-cols-3 flex center">
+        <div class="bg-white rounded shadow text-center "> 
+        <h1 class="font-bold text-2xl mb-5 px-6"> Library sysytem</h1> 
+        <span>Library management system for managing <br> books,users, and borrowing records.</span>
+        </div>
+        <div class="bg-white rounded shadow text-center">
+          <h1 class="font-bold text-2xl mb-5 px-6">E Comerce</h1>
+          <span>E-commerce website buying and selling <br> products online search,filters,payments.</span>
+        </div>
+        <div class="bg-white rounded shadow text-center"> 
+          <h1 class="font-bold text-2xl mb-5 px-6">Web design</h1>
+          <span class="">Creating modern and clean UI designs <br> web applicationsand mobile-friendly layouts.</span>
+        </div>
+      </div>
+  </section>
+  <section id="contact" class="max-w-5xl mx-auto py-20 px-4 bg-white">
+    <h2 class="text-center font-bold text-3xl mb-7">Contact</h2>
+    <div class="max-w-md mx-auto">
+      <form action="" class="space y-4">
+        <input type="text" placeholder="Your Name"  class="w-full border p-3 my-4 rounded">
+        <input type="email" placeholder="Your Email" class="w-full border p-3 my-4 rounded"> 
+        <input type="text" placeholder="Your Message" class="w-full border p-3 my-4 rounded">
+        <button class="bg-blue-500 m-5 text-white w-full py-2 rounded">Send Message</button>
+      </form>
+    </div>
+  </section>
+  <footer class="text-center py-6 bg-gray-100">
+        <p>@ Dhayalan A portfolio</p>
+  </footer>
+
+</body>
+</html>
